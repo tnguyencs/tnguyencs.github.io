@@ -1,0 +1,33 @@
+{
+  "name": "Thomas Nguyen",
+  "role": "Lead Software Engineer",
+  "user": "thomas",
+  "host": "tnguyen",
+
+  "about": [
+    { "label": "Name", "value": "Thomas Nguyen" },
+    { "label": "Role", "value": "Lead Software Engineer" },
+    { "label": "Company", "value": "State Farm" },
+    { "label": "Cloud", "value": "AWS, ROSA (Red Hat OpenShift Service on AWS)" },
+    { "label": "Infra", "value": "Terraform" },
+    { "label": "Languages", "value": "Go, Java, Python, C" },
+    { "label": "APIs", "value": "REST, GraphQL" },
+    { "label": "Observability", "value": "Dynatrace, Splunk" }
+  ],
+
+  "monogram": [
+    "######..##...##",
+    "..##....###..##",
+    "..##....##.#.##",
+    "..##....##..###",
+    "..##....##...##"
+  ],
+
+  "contact": {
+    "email": "thomasnguyencs@gmail.com",
+    "form": {
+      "endpoint": "",
+      "fields": {}
+    }
+  }
+}
