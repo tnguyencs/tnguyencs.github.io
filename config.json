@@ -10,7 +10,7 @@
     { "label": "Company", "value": "State Farm" },
     { "label": "Languages", "value": "Go, Java, Python, C" },
     { "label": "Cloud", "value": "AWS (Lambda, API Gateway, SQS, EC2, S3, Route 53, KMS)" },
-    { "label": "Platform", "value": "OpenShift (ROSA), Docker" },
+    { "label": "Containers", "value": "Docker, OpenShift (ROSA)" },
     { "label": "Delivery", "value": "GitLab CI, Argo CD, Terraform" },
     { "label": "APIs", "value": "REST, GraphQL" },
     { "label": "Observability", "value": "Dynatrace, Splunk" }

@@ -8,7 +8,7 @@ Lead Software Engineer at State Farm.
 
 - **Languages:** Go, Java, Python, C
 - **Cloud:** AWS (Lambda, API Gateway, SQS, EC2, S3, Route 53, KMS)
-- **Platform:** OpenShift (ROSA), Docker
+- **Containers:** Docker, OpenShift (ROSA)
 - **Delivery:** GitLab CI, Argo CD, Terraform
 - **APIs:** REST, GraphQL
 - **Observability:** Dynatrace, Splunk
