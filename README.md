@@ -6,7 +6,9 @@ Lead Software Engineer at State Farm.
 
 ## About me
 
-- **Cloud:** AWS, ROSA (Red Hat OpenShift Service on AWS)
+- **AWS:** Lambda, API Gateway, SQS, EC2, Route 53, S3, KMS
+- **Platform:** OpenShift, ROSA (Red Hat OpenShift Service on AWS), Docker
+- **CI/CD:** GitLab CI, Argo CD
 - **Infra:** Terraform
 - **Languages:** Go, Java, Python, C
 - **APIs:** REST, GraphQL
