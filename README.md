@@ -1,6 +1,21 @@
-# tnguyencs.github.io
+# Thomas Nguyen
 
-Thomas Nguyen's portfolio: a macOS-style terminal you explore by typing or clicking commands.
+Lead Software Engineer at State Farm.
+
+**Live:** [tnguyencs.github.io](https://tnguyencs.github.io), a portfolio you explore from a macOS-style terminal.
+
+## About me
+
+- **Cloud:** AWS, ROSA (Red Hat OpenShift Service on AWS)
+- **Infra:** Terraform
+- **Languages:** Go, Java, Python, C
+- **APIs:** REST, GraphQL
+- **Observability:** Dynatrace, Splunk
+
+## Contact
+
+- Email: [thomasnguyencs@gmail.com](mailto:thomasnguyencs@gmail.com)
+- Or run `message` on the site.
 
 ## Run locally
 
@@ -8,16 +23,4 @@ Thomas Nguyen's portfolio: a macOS-style terminal you explore by typing or click
 python3 -m http.server 4173
 ```
 
-Then open http://localhost:4173.
-
-## Edit content
-
-Everything about me lives in `config.json` (name, role, about lines, email, contact form).
-
-## Contact form
-
-`message` opens the visitor's mail app by default. To send directly, add a Formspree or Web3Forms URL to `contact.form.endpoint` in `config.json` (Web3Forms also needs `"access_key"` under `fields`).
-
-## Themes
-
-`theme` lists them: default, cappuccino, hacker, space.
+Content lives in `config.json`.
