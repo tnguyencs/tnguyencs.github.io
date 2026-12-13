@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T00:18:14.397292+00:00",
+  "title": "Design System: Thomas Nguyen portfolio",
+  "extensions": {
+    "colorMeta": {
+      "terminal-ground": {
+        "role": "neutral",
+        "displayName": "Terminal Ground",
+        "canonical": "#1c1c1e",
+        "tonalRamp": [
+          "#262627",
+          "#404045",
+          "#5b5b62",
+          "#76767f",
+          "#93939a",
+          "#b0b0b5",
+          "#d0d0d3",
+          "#f2f2f2"
+        ]
+      },
+      "titlebar-graphite": {
+        "role": "neutral",
+        "displayName": "Titlebar Graphite",
+        "canonical": "#2c2c2e",
+        "tonalRamp": [
+          "#262627",
+          "#414144",
+          "#5c5c60",
+          "#78787d",
+          "#949499",
+          "#b1b1b4",
+          "#d0d0d2",
+          "#f2f2f2"
+        ]
+      },
+      "text-primary": {
+        "role": "neutral",
+        "displayName": "Text Primary",
+        "canonical": "#e8e8ed",
+        "tonalRamp": [
+          "#242429",
+          "#3a3a4a",
+          "#53536a",
+          "#6b6b89",
+          "#8a8aa3",
+          "#a9a9bc",
+          "#ccccd7",
+          "#f1f1f3"
+        ]
+      },
+      "text-dim": {
+        "role": "neutral",
+        "displayName": "Text Dim",
+        "canonical": "#98989d",
+        "tonalRamp": [
+          "#262627",
+          "#414144",
+          "#5c5c61",
+          "#77777d",
+          "#949499",
+          "#b1b1b4",
+          "#d0d0d2",
+          "#f2f2f2"
+        ]
+      },
+      "prompt-green": {
+        "role": "primary",
+        "displayName": "Prompt Green",
+        "canonical": "#30d158",
+        "tonalRamp": [
+          "#193420",
+          "#186c2d",
+          "#229a40",
+          "#2dc853",
+          "#54d975",
+          "#82e39a",
+          "#b4eec2",
+          "#eef7f0"
+        ]
+      },
+      "link-blue": {
+        "role": "secondary",
+        "displayName": "Link Blue",
+        "canonical": "#409cff",
+        "tonalRamp": [
+          "#11253b",
+          "#004085",
+          "#005bbd",
+          "#0076f5",
+          "#2e93ff",
+          "#66b0ff",
+          "#a3cfff",
+          "#ebf2f9"
+        ]
+      },
+      "key-yellow": {
+        "role": "secondary",
+        "displayName": "Key Yellow",
+        "canonical": "#ffd60a",
+        "tonalRamp": [
+          "#3b3411",
+          "#856e00",
+          "#bd9d00",
+          "#f5cc00",
+          "#ffdc2e",
+          "#ffe566",
+          "#fff0a3",
+          "#f9f7eb"
+        ]
+      },
+      "accent-purple": {
+        "role": "tertiary",
+        "displayName": "Accent Purple",
+        "canonical": "#c77dff",
+        "tonalRamp": [
+          "#29113b",
+          "#4b0085",
+          "#6b00bd",
+          "#8b00f5",
+          "#a52eff",
+          "#bd66ff",
+          "#d7a3ff",
+          "#f3ebf9"
+        ]
+      },
+      "error-red": {
+        "role": "accent",
+        "displayName": "Error Red",
+        "canonical": "#ff6961",
+        "tonalRamp": [
+          "#3b1311",
+          "#850700",
+          "#bd0a00",
+          "#f50c00",
+          "#ff382e",
+          "#ff6e66",
+          "#ffa8a3",
+          "#f9eceb"
+        ]
+      },
+      "orange": {
+        "role": "accent",
+        "displayName": "Orange",
+        "canonical": "#ff9f0a",
+        "tonalRamp": [
+          "#3b2b11",
+          "#855100",
+          "#bd7300",
+          "#f59500",
+          "#ffad2e",
+          "#ffc366",
+          "#ffdba3",
+          "#f9f4eb"
+        ]
+      },
+      "teal": {
+        "role": "accent",
+        "displayName": "Teal",
+        "canonical": "#64d2ff",
+        "tonalRamp": [
+          "#112f3b",
+          "#005e85",
+          "#0086bd",
+          "#00aef5",
+          "#2ec2ff",
+          "#66d3ff",
+          "#a3e4ff",
+          "#ebf5f9"
+        ]
+      },
+      "light-close": {
+        "role": "accent",
+        "displayName": "Close Light",
+        "canonical": "#ff5f57",
+        "tonalRamp": [
+          "#3b1311",
+          "#850600",
+          "#bd0900",
+          "#f50c00",
+          "#ff382e",
+          "#ff6d66",
+          "#ffa8a3",
+          "#f9eceb"
+        ]
+      },
+      "light-minimize": {
+        "role": "accent",
+        "displayName": "Minimize Light",
+        "canonical": "#febc2e",
+        "tonalRamp": [
+          "#3b2e11",
+          "#845a01",
+          "#bc8001",
+          "#f4a701",
+          "#febc2f",
+          "#fece67",
+          "#ffe2a4",
+          "#f9f5eb"
+        ]
+      },
+      "light-zoom": {
+        "role": "accent",
+        "displayName": "Zoom Light",
+        "canonical": "#28c840",
+        "tonalRamp": [
+          "#18341c",
+          "#166e23",
+          "#1f9d32",
+          "#29cc41",
+          "#51dc66",
+          "#7fe68f",
+          "#b2f0bc",
+          "#eef7ef"
+        ]
+      },
+      "night-sky": {
+        "role": "neutral",
+        "displayName": "Night Sky",
+        "canonical": "#14123a",
+        "tonalRamp": [
+          "#1c1b31",
+          "#231f65",
+          "#322d90",
+          "#403abb",
+          "#655fcd",
+          "#8e8adb",
+          "#bbb9e9",
+          "#efeff6"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "terminal": {
+        "displayName": "Terminal",
+        "purpose": "All command output and input."
+      },
+      "terminal-strong": {
+        "displayName": "Terminal Strong",
+        "purpose": "Prompt, command names, field keys."
+      },
+      "chrome": {
+        "displayName": "Chrome",
+        "purpose": "Menu bar items and clock."
+      },
+      "chrome-title": {
+        "displayName": "Chrome Title",
+        "purpose": "Window title with live size."
+      },
+      "button-label": {
+        "displayName": "Button Label",
+        "purpose": "Copy button."
+      }
+    },
+    "shadows": [
+      {
+        "name": "window",
+        "value": "0 0 0 0.5px rgba(0,0,0,0.9), inset 0 0 0 0.5px rgba(255,255,255,0.16), 0 24px 70px rgba(0,0,0,0.55), 0 8px 20px rgba(0,0,0,0.3)",
+        "purpose": "The floating Terminal window."
+      },
+      {
+        "name": "dock",
+        "value": "inset 0 0 0 0.5px rgba(255,255,255,0.22), 0 0 0 0.5px rgba(0,0,0,0.5), 0 10px 30px rgba(0,0,0,0.35)",
+        "purpose": "The dock shelf."
+      },
+      {
+        "name": "tooltip",
+        "value": "inset 0 0 0 0.5px rgba(255,255,255,0.16), 0 4px 12px rgba(0,0,0,0.35)",
+        "purpose": "Dock tooltip."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Window open, minimise, zoom, dock magnify."
+      },
+      {
+        "name": "window-open",
+        "value": "460ms",
+        "purpose": "Scale 0.94 to 1 with blur and fade."
+      },
+      {
+        "name": "window-minimize",
+        "value": "520ms",
+        "purpose": "Shrink into the dock icon."
+      },
+      {
+        "name": "window-close",
+        "value": "220ms ease-in",
+        "purpose": "Fade and scale to 0.96."
+      },
+      {
+        "name": "dock-launch",
+        "value": "700ms",
+        "purpose": "macOS launch bounce when reopening."
+      },
+      {
+        "name": "cursor-blink",
+        "value": "1.06s steps(1)",
+        "purpose": "Block cursor while focused."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "720px"
+      },
+      {
+        "name": "tiny",
+        "value": "380px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Menu Bar Item",
+      "kind": "nav",
+      "refersTo": "menubar-item",
+      "description": "Text button in the translucent menu bar that runs a command.",
+      "html": "<nav class=\"ds-menubar\"><button class=\"ds-menubar-item\">about</button><button class=\"ds-menubar-item\">contact</button><button class=\"ds-menubar-item\">help</button></nav>",
+      "css": ".ds-menubar{display:flex;gap:2px;padding:2px 10px;background:rgba(20,18,40,.85);font:13px/1.4 -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", system-ui, sans-serif;color:rgba(255,255,255,.92)} .ds-menubar-item{border:0;background:none;color:inherit;font:inherit;padding:3px 9px;border-radius:5px} .ds-menubar-item:hover{background:rgba(255,255,255,.14)} .ds-menubar-item:active{background:rgba(64,156,255,.85);color:#fff} .ds-menubar-item:focus-visible{outline:2px solid #409cff;outline-offset:2px}"
+    },
+    {
+      "name": "Traffic Lights",
+      "kind": "custom",
+      "refersTo": "traffic-light",
+      "description": "Close, minimise and zoom controls in the window title bar.",
+      "html": "<div class=\"ds-lights\"><button class=\"ds-light ds-close\" aria-label=\"Close\"><svg viewBox=\"0 0 12 12\"><path d=\"M3.6 3.6l4.8 4.8M8.4 3.6L3.6 8.4\"/></svg></button><button class=\"ds-light ds-min\" aria-label=\"Minimize\"><svg viewBox=\"0 0 12 12\"><path d=\"M3 6h6\"/></svg></button><button class=\"ds-light ds-zoom\" aria-label=\"Zoom\"><svg viewBox=\"0 0 12 12\"><path class=\"f\" d=\"M3.4 8.6V4.6l4 4zM8.6 3.4v4l-4-4z\"/></svg></button></div>",
+      "css": ".ds-lights{display:flex;gap:8px;padding:9px 10px;background:#2c2c2e} .ds-light{width:12px;height:12px;padding:0;border:0;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.25)} .ds-close{background:#ff5f57} .ds-min{background:#febc2e} .ds-zoom{background:#28c840} .ds-light svg{width:12px;height:12px;opacity:0;stroke:rgba(0,0,0,.62);stroke-width:1.3;stroke-linecap:round;fill:none} .ds-light svg .f{fill:rgba(0,0,0,.62);stroke:none} .ds-lights:hover svg,.ds-light:focus-visible svg{opacity:1} .ds-light:active{filter:brightness(.8)} .ds-light:focus-visible{outline:2px solid #409cff;outline-offset:1px}"
+    },
+    {
+      "name": "Help Row",
+      "kind": "button",
+      "refersTo": "help-row",
+      "description": "Clickable command row in the help listing.",
+      "html": "<div class=\"ds-screen\"><button class=\"ds-row\"><span class=\"ds-name\">about</span><span class=\"ds-desc\">who I am and what I work with</span></button><button class=\"ds-row\"><span class=\"ds-name\">contact</span><span class=\"ds-desc\">how to reach me</span></button></div>",
+      "css": ".ds-screen{background:#1c1c1e;padding:8px 12px;font:14px/1.5 ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Monaco, Consolas, monospace;color:#e8e8ed} .ds-row{display:grid;grid-template-columns:11ch 1fr;column-gap:1ch;width:100%;padding:0 0 0 2ch;border:0;background:none;font:inherit;color:inherit;text-align:left;border-radius:3px;cursor:pointer} .ds-name{color:#30d158;font-weight:700} .ds-desc{color:#98989d} .ds-row:hover{background:rgba(255,255,255,.07)} .ds-row:hover .ds-desc{color:#e8e8ed} .ds-row:focus-visible{outline:0;background:rgba(48,209,88,.16)} .ds-row:active{background:rgba(48,209,88,.24)}"
+    },
+    {
+      "name": "Command Link",
+      "kind": "button",
+      "refersTo": "command-link",
+      "description": "Inline runnable command inside output text.",
+      "html": "<div class=\"ds-screen\">next: <button class=\"ds-cmd\">contact</button></div>",
+      "css": ".ds-screen{background:#1c1c1e;padding:8px 12px;font:14px/1.5 ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Monaco, Consolas, monospace;color:#98989d} .ds-cmd{padding:0;border:0;background:none;font:inherit;color:#30d158;font-weight:700;cursor:pointer;text-decoration:underline;text-decoration-color:rgba(48,209,88,.35);text-underline-offset:3px} .ds-cmd:hover{text-decoration-color:currentColor} .ds-cmd:focus-visible{outline:0;background:#30d158;color:#1c1c1e;border-radius:2px} .ds-cmd:active{opacity:.8}"
+    },
+    {
+      "name": "Prompt with Block Cursor",
+      "kind": "input",
+      "refersTo": "terminal-window",
+      "description": "The zsh-style prompt with a block cursor.",
+      "html": "<div class=\"ds-screen\"><span class=\"ds-u\">guest@tnguyen</span> <span class=\"ds-p\">~</span> % about<span class=\"ds-cursor\"> </span></div>",
+      "css": ".ds-screen{background:#1c1c1e;padding:8px 12px;font:14px/1.5 ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Monaco, Consolas, monospace;color:#e8e8ed;white-space:pre} .ds-u{color:#30d158;font-weight:700} .ds-p{color:#409cff;font-weight:700} .ds-cursor{display:inline-block;min-width:1ch;background:#e8e8ed;animation:ds-blink 1.06s steps(1) infinite} @keyframes ds-blink{50%{background:transparent}}"
+    },
+    {
+      "name": "Copy Button",
+      "kind": "button",
+      "refersTo": "copy-button",
+      "description": "Small system button that copies the email.",
+      "html": "<div class=\"ds-screen\"><span class=\"ds-k\">email</span>  <a class=\"ds-a\" href=\"#\">name@example.com</a> <button class=\"ds-copy\">Copy</button></div>",
+      "css": ".ds-screen{background:#1c1c1e;padding:8px 12px;font:14px/1.5 ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Monaco, Consolas, monospace;color:#e8e8ed} .ds-k{color:#ffd60a;font-weight:700} .ds-a{color:#409cff;text-underline-offset:3px;text-decoration-color:rgba(64,156,255,.4)} .ds-copy{font:500 12px/1 -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", system-ui, sans-serif;padding:4px 9px;border-radius:5px;color:#e8e8ed;background:rgba(255,255,255,.1);border:0;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.18),0 1px 1px rgba(0,0,0,.25);cursor:pointer} .ds-copy:hover{background:rgba(255,255,255,.16)} .ds-copy:active{background:rgba(255,255,255,.08)} .ds-copy:focus-visible{outline:2px solid #409cff;outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Guest on Thomas's Machine",
+    "overview": "The site is not a page dressed as a terminal; it is a small macOS desktop in dark mode, and the visitor sits down at it as `guest`. Everything the visitor sees belongs to that machine: a night wallpaper, a translucent menu bar, one Terminal window, and a dock. The command line is the interface, and the window behaves like a real window: it drags, zooms, minimises into the dock and closes.\n\nRestraint comes from the world itself. The terminal is near-black graphite, text is near-white, and colour appears only as the ANSI roles a shell already uses. Nothing decorates; every coloured thing either is a command, a key, a link or a status.",
+    "keyCharacteristics": [
+      "One window, one prompt, one blinking block cursor.",
+      "Every command name is a real button; typing and clicking reach the same place.",
+      "macOS system colours only, each with a single job.",
+      "Motion only where macOS moves: window open, minimise, dock launch bounce."
+    ],
+    "rules": [
+      {
+        "name": "The ANSI Role Rule",
+        "body": "A colour appears only in the role a shell would give it; never as decoration on a neutral element.",
+        "section": "colors"
+      },
+      {
+        "name": "The Green Means Runnable Rule",
+        "body": "If it is green and bold, clicking it runs that command.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Size Rule",
+        "body": "The terminal never changes type size for hierarchy; weight and colour carry it, as in a real shell.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "Edges are 0.5px light-inside, dark-outside hairlines, never solid 1px borders.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** make every command name a real `<button data-cmd>` so typing and clicking stay equivalent.",
+      "**Do** use only the macOS system colours above, each in its ANSI role.",
+      "**Do** keep the terminal at one type size and carry hierarchy with weight and colour.",
+      "**Do** keep motion to window open (460ms), minimise (520ms), close (220ms) and the dock bounce, all on `cubic-bezier(0.16, 1, 0.3, 1)` except close, and drop them under reduced motion.",
+      "**Do** add new sections as new commands listed in `help`, with a shareable `#hash`."
+    ],
+    "donts": [
+      "**Don't** add a hero, badge grid or project cards outside the terminal; new content lives in command output.",
+      "**Don't** use emoji or Unicode symbols as icons; draw them as SVG.",
+      "**Don't** use Apple's logo or other Apple marks; the menu bar uses the authored prompt mark.",
+      "**Don't** add claims (years, metrics, employers) that PRODUCT.md does not list."
+    ]
+  }
+}
