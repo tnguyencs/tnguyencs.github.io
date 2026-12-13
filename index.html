@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="default">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Thomas Nguyen · Lead Software Engineer</title>
+  <meta name="description" content="Thomas Nguyen, Lead Software Engineer at State Farm. AWS, ROSA, Terraform, Go, Java, Python and GraphQL. Explore the portfolio from a terminal.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#14123a">
+  <meta property="og:title" content="Thomas Nguyen · Lead Software Engineer">
+  <meta property="og:description" content="A portfolio you explore from the command line.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>
+    // Apply a saved theme before first paint so the page never flashes the wrong wallpaper.
+    try {
+      var t = localStorage.getItem("theme");
+      if (t && /^(default|cappuccino|hacker|space)$/.test(t)) document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/terminal.js" defer></script>
+</head>
+<body>
+  <h1 class="sr-only">Thomas Nguyen, Lead Software Engineer</h1>
+
+  <header class="menubar">
+    <div class="menubar-left">
+      <svg class="menubar-mark" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 4.5L7 8l-4 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 12h4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span class="menubar-app">Terminal</span>
+      <nav class="menubar-nav" aria-label="Commands">
+        <button type="button" class="menubar-item" data-cmd="about">about</button>
+        <button type="button" class="menubar-item" data-cmd="contact">contact</button>
+        <button type="button" class="menubar-item" data-cmd="theme">theme</button>
+        <button type="button" class="menubar-item" data-cmd="help">help</button>
+      </nav>
+    </div>
+    <time class="menubar-clock" id="clock"></time>
+  </header>
+
+  <main class="desktop" id="desktop">
+    <section class="window" id="window" aria-label="Terminal">
+      <div class="titlebar" id="titlebar">
+        <div class="lights">
+          <button type="button" class="light light-close" id="btn-close" aria-label="Close terminal">
+            <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.6 3.6l4.8 4.8M8.4 3.6L3.6 8.4"/></svg>
+          </button>
+          <button type="button" class="light light-min" id="btn-min" aria-label="Minimize terminal">
+            <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 6h6"/></svg>
+          </button>
+          <button type="button" class="light light-zoom" id="btn-zoom" aria-label="Zoom terminal" aria-pressed="false">
+            <svg viewBox="0 0 12 12" aria-hidden="true"><path class="fill" d="M3.4 8.6V4.6l4 4zM8.6 3.4v4l-4-4z"/></svg>
+          </button>
+        </div>
+        <div class="title" aria-hidden="true">guest — -zsh — <span id="dims">96×28</span></div>
+      </div>
+
+      <div class="screen" id="screen">
+        <div class="output" id="output" role="log" aria-live="polite" aria-label="Terminal output"></div>
+        <form class="prompt-line" id="prompt-form" autocomplete="off">
+          <label class="prompt" for="cmd" id="prompt-label"><span class="p-user">guest@tnguyen</span> <span class="p-path">~</span> <span class="p-sym">%</span><span class="sr-only"> type a command</span></label>
+          <div class="input-wrap">
+            <input id="cmd" name="cmd" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-describedby="cmd-hint">
+            <span class="mirror" id="mirror" aria-hidden="true"></span>
+          </div>
+          <span class="sr-only" id="cmd-hint">Commands: about, contact, message, theme, help, clear. Tab completes, arrow keys recall history.</span>
+        </form>
+      </div>
+
+      <noscript>
+        <div class="screen noscript">
+          <p><span class="c-green">Thomas Nguyen</span> · Lead Software Engineer at State Farm</p>
+          <p>AWS · ROSA · Terraform · Go · Java · Python · GraphQL</p>
+          <p>email <a href="mailto:thomasnguyencs@gmail.com">thomasnguyencs@gmail.com</a></p>
+        </div>
+      </noscript>
+    </section>
+  </main>
+
+  <footer class="dock-wrap">
+    <div class="dock">
+      <button type="button" class="dock-item is-running" id="dock-terminal" aria-label="Terminal">
+        <img src="assets/img/terminal-icon.svg" alt="" width="52" height="52">
+        <span class="dock-tip" aria-hidden="true">Terminal</span>
+        <span class="dock-dot" aria-hidden="true"></span>
+      </button>
+    </div>
+  </footer>
+</body>
+</html>
